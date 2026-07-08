@@ -1,5 +1,3 @@
-# Autonomous AI Agent - 60-Minute Build Challenge
-
 ## 📋 Overview
 
 This is a Python-based autonomous AI agent system that:
